@@ -1,4 +1,4 @@
-<img src='https://images.freeimages.com/images/large-previews/825/linked-hands-1308777.jpg' height='60' alt='Lending a hand for you' />
+<img src='https://images.freeimages.com/images/large-previews/5cb/link-1484278.jpg' height='100' alt='Lending a hand for you' />
 
 # Getting Started
 Nulla facilisi. Mauris sapien nulla, elementum dignissim ligula in, porta ornare dolor. Maecenas et turpis vitae nisl rhoncus dignissim. Proin dapibus erat lectus, quis molestie purus rhoncus sed. Duis consequat fermentum felis. Etiam finibus pellentesque pretium. Sed ullamcorper lorem et blandit consectetur.
